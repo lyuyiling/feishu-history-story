@@ -1,4 +1,7 @@
-anthropic>=0.25.0
 requests>=2.31.0
 schedule>=1.2.0
 python-dotenv>=1.0.0
+
+# AI 服务（选择其中一个或两个都安装）
+dashscope>=1.14.0        # 阿里云通义千问（推荐，国内访问稳定）
+anthropic>=0.25.0        # Claude（备用，需要国际网络）

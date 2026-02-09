@@ -5,7 +5,13 @@ from dotenv import load_dotenv
 # 加载 .env 文件
 load_dotenv()
 
-# Claude API 配置
+# AI 配置（支持多个AI服务）
+AI_PROVIDER = os.getenv("AI_PROVIDER", "dashscope")  # dashscope (通义千问) 或 anthropic (Claude)
+
+# 阿里云通义千问配置（推荐，国内访问稳定）
+DASHSCOPE_API_KEY = os.getenv("DASHSCOPE_API_KEY")
+
+# Claude API 配置（备用）
 CLAUDE_API_KEY = os.getenv("CLAUDE_API_KEY")
 
 # 飞书机器人配置
